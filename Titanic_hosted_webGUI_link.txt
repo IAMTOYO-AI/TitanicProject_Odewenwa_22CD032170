@@ -1,6 +1,6 @@
-Oshiolema Omokhapue
-22CG031931
+Name: Odewenwa Oluwatoyosi
+Matriculation Number: 22CD032170
 Random Forest Classifier
 Joblib
-https://github.com/Oshiolema/titanic-survival-prediction-22cg031931.git
-https://titanic-survival-prediction-22cg031931.onrender.com
+github link: https://github.com/IAMTOYO-AI/HouseProject_Project_Odewenwa_22CD032170.git
+live site link: https://houseproject-project-odewenwa-22cd032170.onrender.com
